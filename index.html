@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com https://yt3.googleusercontent.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; connect-src 'self' https://formsubmit.co; form-action 'self' https://formsubmit.co; object-src 'none'; base-uri 'self'; upgrade-insecure-requests" />
+  <title>SACAFILMS</title>
+  <meta name="description" content="SacaFilms — Independent filmmaker portfolio and Canon GL2 archive." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Jost:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=resp1" />
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="header-left">
+      <a href="#/" class="brand-link" id="brand-link" aria-label="SacaFilms Home">
+        <span class="globe-wrap" title="SacaFilms">
+          <canvas id="saca-globe" class="saca-globe" width="320" height="320" aria-hidden="true"></canvas>
+        </span>
+        <img src="assets/sacafilms-logo.png" alt="SacaFilms" class="brand-logo" />
+      </a>
+    </div>
+
+    <nav class="primary-nav" aria-label="Film categories">
+      <a href="#/films" class="nav-link" data-route="films">FILMS</a>
+      <a href="#/gl2" class="nav-link nav-link-gl2" data-route="gl2">
+        <img src="assets/canon-gl2.png" alt="" class="nav-gl2-cam" aria-hidden="true" />
+        <span>GL2 ARCHIVE</span>
+      </a>
+      <a href="#/shorts" class="nav-link" data-route="shorts">SHORTS</a>
+    </nav>
+
+    <nav class="secondary-nav" aria-label="Info and social links">
+      <a href="https://www.instagram.com/sacafilms/" class="nav-icon-link" target="_blank" rel="noopener noreferrer" aria-label="SacaFilms on Instagram" title="Instagram @sacafilms">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="2.5" y="2.5" width="19" height="19" rx="5.2" fill="none" stroke="currentColor" stroke-width="1.8" />
+          <circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="1.8" />
+          <circle cx="17.4" cy="6.6" r="1.2" fill="currentColor" />
+        </svg>
+      </a>
+      <a href="https://www.youtube.com/@SacaFilms/featured" class="nav-icon-link nav-icon-yt" target="_blank" rel="noopener noreferrer" aria-label="SacaFilms on YouTube" title="YouTube @SacaFilms">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="2" y="5" width="20" height="14" rx="4.2" fill="none" stroke="currentColor" stroke-width="1.8" />
+          <polygon points="10,9.2 15.6,12 10,14.8" fill="currentColor" />
+        </svg>
+      </a>
+      <a href="#/about" class="nav-link secondary" data-route="about">About</a>
+      <a href="#/contact" class="nav-link secondary" data-route="contact">Contact</a>
+    </nav>
+
+    <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-drawer-nav">
+      <a href="#/" class="mobile-nav-link" data-route="home">ALL FILMS</a>
+      <a href="#/films" class="mobile-nav-link" data-route="films">FILMS</a>
+      <a href="#/gl2" class="mobile-nav-link mobile-nav-gl2" data-route="gl2">
+        <img src="assets/canon-gl2.png" alt="" class="mobile-gl2-cam" aria-hidden="true" />
+        <span>GL2 ARCHIVE</span>
+      </a>
+      <a href="#/shorts" class="mobile-nav-link" data-route="shorts">SHORTS</a>
+      <div class="mobile-drawer-divider"></div>
+      <a href="#/about" class="mobile-nav-link secondary" data-route="about">About</a>
+      <a href="#/contact" class="mobile-nav-link secondary" data-route="contact">Contact</a>
+      <div class="mobile-drawer-socials">
+        <a href="https://www.instagram.com/sacafilms/" class="nav-icon-link" target="_blank" rel="noopener noreferrer" aria-label="SacaFilms on Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2.5" y="2.5" width="19" height="19" rx="5.2" fill="none" stroke="currentColor" stroke-width="1.8" />
+            <circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="1.8" />
+            <circle cx="17.4" cy="6.6" r="1.2" fill="currentColor" />
+          </svg>
+        </a>
+        <a href="https://www.youtube.com/@SacaFilms/featured" class="nav-icon-link nav-icon-yt" target="_blank" rel="noopener noreferrer" aria-label="SacaFilms on YouTube">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2" y="5" width="20" height="14" rx="4.2" fill="none" stroke="currentColor" stroke-width="1.8" />
+            <polygon points="10,9.2 15.6,12 10,14.8" fill="currentColor" />
+          </svg>
+        </a>
+      </div>
+    </nav>
+  </div>
+
+  <main id="app-main" class="app-main" aria-live="polite"></main>
+
+  <script src="films.js?v=sync10"></script>
+  <script src="globe.js?v=resp1"></script>
+  <script src="app.js?v=home1"></script>
+</body>
+</html>
