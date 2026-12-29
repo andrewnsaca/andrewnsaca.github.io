@@ -233,7 +233,7 @@
     mainEl.innerHTML = `
       <section class="about-page">
         <div class="about-hero-frame about-hero-portrait">
-          <img src="assets/about-andrew.jpg?v=3" alt="Andrew Saca" />
+          <img src="assets/about-andrew.jpg?v=4" alt="Andrew Saca" />
         </div>
 
         <h1 class="about-heading">SacaFilms</h1>
